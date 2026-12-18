@@ -1,0 +1,36 @@
+# Disclaimer
+AU Small Finance Bank Limited, hereinafter referred as “AUSFB”, maintains this site (the 'Site') for your communication, personal information and education. You are free to browse the Site, you may download material displayed on the Site for personal and non-commercial use only, provided you also retain all copyright and other proprietary notices contained on the materials. You may not, however, distribute, modify, transmit, reuse, report, or use the contents of the Site for public or commercial purposes, including the text, contents, images, audio, and video without AUSFB’s written permission. Your access and use of the Site is also subject to the terms and conditions ("Terms and Conditions") and all applicable laws. By accessing and browsing the Site, you accept, without limitation or qualification, the Terms and Conditions and acknowledge that any other agreement between you and AUSFB are superseded and of no force or effect.
+
+Any Content on Website must not be construed as investment advice, and you should exercise due caution and/or seek independent advice before entering into any investment or financial obligation based on the Content.
+
+The contents displayed or the products/services offered on the Linked Websites or any quality of the same are not endorsed, verified or monitored by Bank in any way. Bank makes no representation or warranty, express or implied, of any kind whatsoever, pertaining to the Linked Websites.
+
+Though the Bank will take steps to prevent introduction of virus and other such destructive materials on the Website, it does not represent, warrant or guarantee that the Website or the Content downloaded from the Website or Linked Websites do not contain such virus or destructive materials. Bank is not liable for any damage or harm attributable to such virus or destructive materials. The Bank does not warrant that the Website or functions thereof will be uninterrupted or free of any error or defect.
+
+You or any third party accessing the Website irrevocably agrees to the exclusive jurisdiction of the courts at Jaipur, Rajasthan, in relation any matter connected or related to use or access of the Website and waives any objection to any proceedings on grounds of venue or on the grounds that the proceedings have been brought in an inconvenient forum. The governing law in such legal proceedings referred to above shall be the laws of India, for the time being in force.
+
+## Multiligual Disclaimer
+For the convenience of our esteemed customers and as a value added service, AU Small Finance Bank&#39;s website provides/ may provide information about our various products in language/s other than English. In order to ensure consistency in understanding and for avoidance of any doubts, contents in English language should be relied upon and shall be construed to be final and binding in the event of any dispute / inconsistencies. AU Small Finance Bank does not undertake any liability or responsibility for the details, accuracy, completeness or correct sequence of any content or information provided herein. The information is subject to change, updation, revision, verification and amendment without notice and such information may change materially.Any Content on Website must not be construed as investment advice, and you should exercise due caution and/or seek independent advice before entering into any investment or financial obligation based on the Content.
+
+The contents displayed or the products/services offered on the Linked Websites or any quality of the same are not endorsed, verified or monitored by Bank in any way. Bank makes no representation or warranty, express or implied, of any kind whatsoever, pertaining to the Linked Websites.
+
+Though the Bank will take steps to prevent introduction of virus and other such destructive materials on the Website, it does not represent, warrant or guarantee that the Website or the Content downloaded from the Website or Linked Websites do not contain such virus or destructive materials. Bank is not liable for any damage or harm attributable to such virus or destructive materials. The Bank does not warrant that the Website or functions thereof will be uninterrupted or free of any error or defect.
+
+You or any third party accessing the Website irrevocably agrees to the exclusive jurisdiction of the courts at Jaipur, Rajasthan, in relation any matter connected or related to use or access of the Website and waives any objection to any proceedings on grounds of venue or on the grounds that the proceedings have been brought in an inconvenient forum. The governing law in such legal proceedings referred to above shall be the laws of India, for the time being in force.
+
+## Pradhan Mantri Jan Dhan Yojana Disclaimer
+Disclaimer: Please note customers don’t need to deposit any amount to avail loans through Pradhan Mantri Jan Dhan Yojana (PMJDY) and AU Small Finance Bank does not send any communication around this to the customers. If you receive any communication claiming to provide loans on behalf of this scheme or the bank, report to your nearest AU Small Finance Bank branch immediately. PMJDY is a flagship scheme of the Government that is being implemented by the Department of Financial Services (DFS). There is no provision of disbursement of any loans under this scheme from the Department. Loans, if any, to the PMJDY account-holders are provided by banks under extant guidelines.
+
+## Insurance Disclaimer:
+AU Small Finance Bank Limited (“AU Bank”) with registered office at 19-A, Dhuleshwar Garden, Ajmer Road, Jaipur-302001, Rajasthan (CIN: L36911RJ1996PLC011381) is a Corporate Agent (Composite, IRDAI Registration No: CA0515). Tel: 1800 1200 1200 / 1800 26 66677. | website: www.au.bank.in. Purchase by AU Bank’s customers of any insurance products is purely voluntary and is not linked to availment of any other facility from AU Bank. The insurance products offered here are underwritten by respective insurance company.
+
+## Investments Disclaimers
+AU Small Finance Bank Limited ("AU Bank"), having its registered office at 19-A, Dhuleshwar Garden, Ajmer Road, Jaipur - 302001, Rajasthan. Toll-Free: 1800 1200 1200 / 1800 26 66677 | Website: www.au.bank.in.
+
+Investment products offered through AU Bank are purchased solely at the customer's discretion. The purchase of any investment product is entirely voluntary and is neither linked to nor a prerequisite for availing any banking facility, product, or service offered by AU Bank.
+
+AU Small Finance Bank Limited is registered with the Association of Mutual Funds in India (AMFI) as a Mutual Fund Distributor and Specialized Investment Fund (SIF) Distributor under ARN-124591. The initial registration date of ARN-124591 is 23 June 2017, and the ARN is currently valid up to 30 June 2029.
+
+All non-Mutual Fund investment products, including but not limited to Portfolio Management Services (PMS), Alternative Investment Funds (AIFs), GIFT City funds, and securities such as bonds, are offered on a referral basis only.
+
+Disclaimer: AU Small Finance Bank Limited ("AU Bank") acts solely as a referral partner and facilitates the referral of interested customers to Motilal Oswal Financial Services Limited ("MOFSL"). The opening, operation, maintenance, and servicing of the Demat and Trading Account are undertaken exclusively by MOFSL.

@@ -1,0 +1,2 @@
+# How do I download the statement in my preferred format?
+1. Login to the AU 0101 Business App 2. Go to Bank side 3. In Accounts section, click Statement to view accounts 2. Select the account from the drop down and view the statement 3. Filter by month or custom date 4. Filter by transaction type and amount range 5. After applying filters, click on Download 6. Choose the format to download the statement (Excel/CSV/PDF) 7. The statement will be downloaded.

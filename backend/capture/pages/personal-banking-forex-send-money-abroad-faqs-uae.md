@@ -1,0 +1,10 @@
+## UAE FAQs
+- What is Transfer Funds Abroad Facility? This facility allows AU Small Finance Bank customers to send money internationally for purposes like family support, education, or investments.
+- How long does it take to send money to the UAE from India? Transfers generally take 1–3 business days, depending on the destination and currency.
+- Who is eligible to do a Funds Transfer abroad? Both Resident Indians and Non-Resident Indians (NRIs) with valid accounts in AU Small Finance Bank are eligible.
+- In which currencies can I send money to the UAE from India? Common currencies include USD, AED, SAR, and other currencies used in the UAE.
+- Where do I view the exchange rates? You can view exchange rates on our AU Small Finance Bank website.
+- What are the charges for sending money to the UAE from India? The charges for sending money to the UAE from India include commission, SWIFT charges, foreign bank fees, and applicable taxes.
+- What is the limit for a Resident Individual for sending money to the UAE from India? Under the Liberalized Remittance Scheme (LRS), the limit is USD 250,000 per financial year.
+- What is the limit for sending money to the UAE from India from an NRE Account? NRE account holders can send money abroad freely, subject to AU Small Finance Bank's policies.
+- What is the limit for sending money to the UAE from India from an NRO Account? The annual limit for transferring funds from an NRO account is USD 1 million.

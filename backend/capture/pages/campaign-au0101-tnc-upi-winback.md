@@ -1,0 +1,14 @@
+# Terms & Conditions
+- ₹25 cashback on UPI transaction done from AU 0101.
+- Minimum transaction value must be ₹250.
+- Applicable only on merchant (P2M) transactions.
+- Cashback will be credited to the AU Savings Account or AU RuPay Credit Card used for the transaction.
+- Transactions must be done via AU Savings Account or AU RuPay Credit Card.
+- Offer valid for users who haven’t done a successful UPI transaction on AU 0101 since 01-Jan-2025 (excluding this date) but have transacted before.
+- Offer valid once per customer on the first eligible transaction only.
+- Limited to the first 5,000 customers.
+- Offer valid from 08-May-2025 to 31-May-2025 (both days inclusive).
+- Cashback will be credited to the user’s AU Savings Account or AU Credit Card within 60 days after the end of the offer period.
+- ⁠Any dispute shall be subject to jurisdiction of the Hon’ble High Court of judicature for Jaipur and all subordinate courts thereto.
+- AU Small Finance Bank reserves the right to withdraw or alter any of the terms and conditions of the offer at any time without prior notice
+- AU Small Finance Bank is neither responsible for nor guarantees the product/services of participating establishments.

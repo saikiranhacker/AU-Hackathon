@@ -1,0 +1,2 @@
+# How to book a bus ticket on AU 0101 App?
+Go to AU 0101 App and click on Bus. - Select the source and destination cities, travel date, type of bus and tap on Search Bus. - Tap on your preferred bus based on timings and cost. - Choose the seat and tap on Proceed to select your boarding and drop point. - Enter traveler details and tap on Proceed to confirm your details and tap on Pay Securely to book your bus ticket.

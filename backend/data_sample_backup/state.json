@@ -1,0 +1,667 @@
+{
+ "active": 1,
+ "previous": null,
+ "registry": {
+  "http://127.0.0.1:8765/site/products/au-digital-savings-account.html": {
+   "etag": "\"4094c8ba09a7066a7091e27ce2273b82\"",
+   "last_modified": "Sun, 13 Dec 2026 05:26:52 GMT",
+   "hash": "9c726bbf9c8f5b9468a1d799e180e4240da442e2740935d4572341473429dbeb",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/products/au-digital-savings-account.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/products/au-digital-savings-account.html",
+    "title": "AU Digital Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": "2026-06-01",
+    "effective_from": "2026-06-01",
+    "expiry": null,
+    "reviewed": "2026-06-01",
+    "doc_version": "3.2",
+    "product": "au-digital-savings-account",
+    "chunks": 5,
+    "quarantined_chunks": 0,
+    "simhash": 8853832970080563283,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/products/au-digital-savings-account-print.html": {
+   "etag": "\"17931f3d8a1925ca4bba1113c73916bf\"",
+   "last_modified": "Sun, 13 Dec 2026 05:26:52 GMT",
+   "hash": "e0453353472f6e52ce842b0b1be5ffd5f9bbd9b03df8ef3437629d7dd40d7d51",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/products/au-digital-savings-account.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/products/au-digital-savings-account.html",
+    "title": "AU Digital Savings Account (print view)",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": "2026-06-01",
+    "effective_from": "2026-06-01",
+    "expiry": null,
+    "reviewed": "2026-06-01",
+    "doc_version": null,
+    "product": "au-digital-savings-account",
+    "chunks": 5,
+    "quarantined_chunks": 0,
+    "simhash": 8853832974341976147,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/products/au-royale-savings-account.html": {
+   "etag": "\"3bc239ac7ade8d2238e3bcdc732d95c4\"",
+   "last_modified": "Sun, 13 Dec 2026 05:26:52 GMT",
+   "hash": "614cccf97fd0746afa9cbebe36c855ac4c71d2c89925f870801b9b3b48e018b1",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/products/au-royale-savings-account.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/products/au-royale-savings-account.html",
+    "title": "AU Royale Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": "2026-06-01",
+    "effective_from": "2026-06-01",
+    "expiry": null,
+    "reviewed": "2026-06-01",
+    "doc_version": null,
+    "product": "au-royale-savings-account",
+    "chunks": 5,
+    "quarantined_chunks": 0,
+    "simhash": 7116425778820756738,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/products/au-royale-savings-account-offer.html": {
+   "etag": "\"c8cf8207520586c8c32860ae8d7c9806\"",
+   "last_modified": "Sun, 13 Dec 2026 05:26:52 GMT",
+   "hash": "6407db366306c805d16b487fdc49e4f4848d785e4be5334a83c39dd657f260d0",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/products/au-royale-savings-account-offer.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/products/au-royale-savings-account-offer.html",
+    "title": "AU Royale Savings Account - Festive Offer",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": "2026-12-01",
+    "effective_from": "2026-12-01",
+    "expiry": null,
+    "reviewed": "2026-12-01",
+    "doc_version": null,
+    "product": "au-royale-savings-account",
+    "chunks": 2,
+    "quarantined_chunks": 0,
+    "simhash": 3675371348375384146,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/products/au-zero-savings-account.html": {
+   "etag": "\"131f69a98ef8a7849f1198c4a8e64d4b\"",
+   "last_modified": "Sun, 13 Dec 2026 05:26:52 GMT",
+   "hash": "bbce7a7bd6e183547ed9b98c8049b241371b7cf684e2fa8e6ce173658174b0ee",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/products/au-zero-savings-account.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/products/au-zero-savings-account.html",
+    "title": "AU Zero Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": "2026-06-01",
+    "effective_from": "2026-06-01",
+    "expiry": null,
+    "reviewed": "2026-06-01",
+    "doc_version": null,
+    "product": "au-zero-savings-account",
+    "chunks": 5,
+    "quarantined_chunks": 0,
+    "simhash": 6039272701898699920,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/cards/au-everyday-credit-card.html": {
+   "etag": "\"87726d128bd4a785bc5ccd4cf87302f2\"",
+   "last_modified": "Sun, 13 Dec 2026 05:26:52 GMT",
+   "hash": "66d623f20eb233463c1512781d5b56afc3ef2d3ee418eed8292cf7077ddd13a7",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/cards/au-everyday-credit-card.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/cards/au-everyday-credit-card.html",
+    "title": "AU Everyday Credit Card",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": "2026-07-15",
+    "effective_from": "2026-07-15",
+    "expiry": null,
+    "reviewed": "2026-07-15",
+    "doc_version": null,
+    "product": "au-everyday-credit-card",
+    "chunks": 5,
+    "quarantined_chunks": 0,
+    "simhash": 18410138218501853873,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/loans/au-personal-loan.html": {
+   "etag": "\"7f386c0e6f0cf9d86a01f9a79e0bce98\"",
+   "last_modified": "Sun, 13 Dec 2026 05:26:52 GMT",
+   "hash": "3cb2a8faf6e6562142e30646d2243d641a4e90ee360f7823aab640b57f2a4f8b",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/loans/au-personal-loan.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/loans/au-personal-loan.html",
+    "title": "AU Personal Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": "2026-07-15",
+    "effective_from": "2026-07-15",
+    "expiry": null,
+    "reviewed": "2026-07-15",
+    "doc_version": null,
+    "product": "au-personal-loan",
+    "chunks": 5,
+    "quarantined_chunks": 0,
+    "simhash": 5703723552867710549,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/products/au-legacy-account.html": {
+   "status": 404,
+   "fail_count": 5,
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "error": "HTTP 404",
+   "flags": [
+    "removed"
+   ]
+  },
+  "http://127.0.0.1:8765/site/charges/schedule-of-charges.html": {
+   "etag": "\"b51b0bb1d91dde12342b360710c89751\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "bcd4ec7a7ccf8b59b79f63b89fda19c5fa0e244181b1fdd776020e547d5d22d6",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/charges/schedule-of-charges.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/charges/schedule-of-charges.html",
+    "title": "Schedule of Charges - Savings Accounts",
+    "page_type": "charges_schedule",
+    "rank": 1,
+    "lang": "en",
+    "published": "2026-10-01",
+    "effective_from": "2026-10-01",
+    "expiry": null,
+    "reviewed": "2026-10-01",
+    "doc_version": "Oct-2026",
+    "product": null,
+    "chunks": 2,
+    "quarantined_chunks": 0,
+    "simhash": 14680485994497207182,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/charges/interest-rates.html": {
+   "etag": "\"38ab28ecf80b1a2c1110e9ab0d00722b\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "2b9c3948ecffd247d1b432e1883fe039888a661301a2422e44c3e9fcfb3016fc",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/charges/interest-rates.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/charges/interest-rates.html",
+    "title": "Savings Account Interest Rates",
+    "page_type": "interest_rates",
+    "rank": 1,
+    "lang": "en",
+    "published": "2026-11-01",
+    "effective_from": "2026-11-01",
+    "expiry": null,
+    "reviewed": "2026-11-01",
+    "doc_version": null,
+    "product": null,
+    "chunks": 2,
+    "quarantined_chunks": 0,
+    "simhash": 4678360814351195341,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/policy/grievance-redressal.html": {
+   "etag": "\"8a2f57237a118212073e3eee09402561\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "67327be28d4b5e61032107b1b947909b0bde1a71fcdaa943488ae30518de312f",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/policy/grievance-redressal.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/policy/grievance-redressal.html",
+    "title": "Grievance Redressal Policy",
+    "page_type": "policy",
+    "rank": 3,
+    "lang": "en",
+    "published": "2026-04-01",
+    "effective_from": "2026-04-01",
+    "expiry": null,
+    "reviewed": "2026-04-01",
+    "doc_version": null,
+    "product": null,
+    "chunks": 3,
+    "quarantined_chunks": 0,
+    "simhash": 13330263340782878917,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/support/report-fraud.html": {
+   "etag": "\"8ba7e0b2ddaf123451ffd00ef532c0ea\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "bb612dc2c0e65b5765911b873004ea7d7bb01cc25ebf39644457aa75b15328b2",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/support/report-fraud.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/support/report-fraud.html",
+    "title": "Report Fraud or a Lost Card",
+    "page_type": "support",
+    "rank": 3,
+    "lang": "en",
+    "published": "2026-04-01",
+    "effective_from": "2026-04-01",
+    "expiry": null,
+    "reviewed": "2026-04-01",
+    "doc_version": null,
+    "product": null,
+    "chunks": 1,
+    "quarantined_chunks": 0,
+    "simhash": 4949809575013456644,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/faq/faq.html": {
+   "etag": "\"fdd8eace38e60086912750775d132fdc\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "83b82d06c8f19ec613fefaba05555858271a4db4966b9d2ac7f7b738e4f888f4",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/faq/faq.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/faq/faq.html",
+    "title": "Frequently Asked Questions",
+    "page_type": "faq",
+    "rank": 4,
+    "lang": "en",
+    "published": "2026-06-01",
+    "effective_from": "2026-06-01",
+    "expiry": null,
+    "reviewed": "2026-06-01",
+    "doc_version": null,
+    "product": null,
+    "chunks": 5,
+    "quarantined_chunks": 0,
+    "simhash": 17051570651220116209,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/faq/faq-hi.html": {
+   "etag": "\"df14d868e10e72286f9b3c381bbce4d5\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "f9806309a7c49d3f34f3661349f18fcd6e81928d85245b35f22cfa41f2e4709b",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/faq/faq-hi.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/faq/faq-hi.html",
+    "title": "अक्सर पूछे जाने वाले प्रश्न",
+    "page_type": "faq",
+    "rank": 4,
+    "lang": "hi",
+    "published": "2026-06-01",
+    "effective_from": "2026-06-01",
+    "expiry": null,
+    "reviewed": "2026-06-01",
+    "doc_version": null,
+    "product": null,
+    "chunks": 3,
+    "quarantined_chunks": 0,
+    "simhash": 14781660375373791624,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/blog/savings-account-guide.html": {
+   "etag": "\"70f9449eacb635b16979d980629b780f\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "ead207967de7974183ba51231b58c303ecaccdd5ec3ecb3e457ca97517945db0",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/blog/savings-account-guide.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/blog/savings-account-guide.html",
+    "title": "How to open a savings account: a simple guide",
+    "page_type": "blog",
+    "rank": 4.5,
+    "lang": "en",
+    "published": "2026-02-10",
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-02-10",
+    "doc_version": null,
+    "product": "au-digital-savings-account",
+    "chunks": 2,
+    "quarantined_chunks": 0,
+    "simhash": 5182367598890447898,
+    "flags": []
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/site/blog/savings-tips.html": {
+   "etag": "\"2ebfce0f426158da273aac23c1690a60\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "a191a25371608d2ec9515cb3c7cfce6ceffcc2da92e9893a26f3580b35f5ff12",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/blog/savings-tips.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/blog/savings-tips.html",
+    "title": "Five tips to grow your savings",
+    "page_type": "blog",
+    "rank": 4.5,
+    "lang": "en",
+    "published": "2026-08-01",
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-08-01",
+    "doc_version": null,
+    "product": null,
+    "chunks": 0,
+    "quarantined_chunks": 1,
+    "simhash": 14263813819338118440,
+    "flags": [
+     "injection_quarantined"
+    ]
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": [
+    "injection_quarantined"
+   ]
+  },
+  "http://127.0.0.1:8765/site/blog/festive-offer.html": {
+   "etag": "\"28e7cf978636713269edde5e1dfedff3\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "6de805bce27da200ea44db4ffa33ad7b1ea5cb6fabc9cfeffc56868d81060ba5",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/blog/festive-offer.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/blog/festive-offer.html",
+    "title": "Festive savings offer",
+    "page_type": "blog",
+    "rank": 4.5,
+    "lang": "en",
+    "published": "2025-01-05",
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2025-01-05",
+    "doc_version": null,
+    "product": null,
+    "chunks": 1,
+    "quarantined_chunks": 0,
+    "simhash": 1225296624353040771,
+    "flags": [
+     "stale_review"
+    ]
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": [
+    "stale_review"
+   ]
+  },
+  "http://127.0.0.1:8765/site/archive/savings-rates-2023.html": {
+   "etag": "\"248455e1d733f49c666705f20d189c66\"",
+   "last_modified": "Sun, 13 Dec 2026 05:27:29 GMT",
+   "hash": "5a2fe7ba35273e612375f7ffddec16afb9ef6056ba5f07818b1350e553924039",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "http://127.0.0.1:8765/site/archive/savings-rates-2023.html",
+   "info": {
+    "url": "http://127.0.0.1:8765/site/archive/savings-rates-2023.html",
+    "title": "Savings Account Interest Rates (2023)",
+    "page_type": "interest_rates",
+    "rank": 5,
+    "lang": "en",
+    "published": "2023-04-01",
+    "effective_from": "2023-04-01",
+    "expiry": "2025-03-31",
+    "reviewed": null,
+    "doc_version": null,
+    "product": null,
+    "chunks": 2,
+    "quarantined_chunks": 0,
+    "simhash": 765619070891965572,
+    "flags": [
+     "expired"
+    ]
+   },
+   "last_crawled": "2026-12-13T11:26:06+05:30",
+   "last_checked": "2026-12-13T11:29:43+05:30",
+   "flags": [
+    "expired"
+   ]
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-13T11:26:06+05:30",
+   "event": "swap",
+   "version": 1,
+   "changed": 17,
+   "failed": 1
+  }
+ ],
+ "versions": [
+  {
+   "version": 1,
+   "built_at": "2026-12-13T11:26:06+05:30",
+   "pages": 16,
+   "chunks": 48,
+   "facts": 106
+  }
+ ],
+ "crawl": {
+  "state": "completed",
+  "trigger": "admin",
+  "started_at": "2026-12-13T11:29:43+05:30",
+  "finished_at": "2026-12-13T11:29:43+05:30",
+  "pages_total": 20,
+  "changed": 0,
+  "unchanged": 17,
+  "failed": 1,
+  "excluded": 2,
+  "aliases": 0,
+  "message": "no changes; index version kept",
+  "version": 1
+ },
+ "config": {
+  "max_in_flight": 40,
+  "rate_session_per_min": 30,
+  "rate_ip_per_min": 120,
+  "rate_new_sessions_per_min": 30,
+  "search_only": false
+ },
+ "failed_urls": [
+  {
+   "url": "http://127.0.0.1:8765/site/products/au-legacy-account.html",
+   "status": 404,
+   "error": "HTTP 404",
+   "fail_count": 5
+  }
+ ],
+ "excluded_urls": [
+  {
+   "url": "http://127.0.0.1:8765/site/login.html",
+   "reason": "deny-list (*/login*)"
+  },
+  {
+   "url": "http://127.0.0.1:8765/site/calculators/emi.html",
+   "reason": "deny-list (*/calculator*)"
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "au-digital-savings-account:documents",
+   "product": "au-digital-savings-account",
+   "topic": "documents",
+   "type": "outranked",
+   "status": "needs_review",
+   "winner_url": "http://127.0.0.1:8765/site/products/au-digital-savings-account.html",
+   "sources": [
+    {
+     "url": "http://127.0.0.1:8765/site/products/au-digital-savings-account.html",
+     "title": "AU Digital Savings Account",
+     "rank": 2,
+     "rank_label": "Official product page",
+     "effective_from": "2026-06-01",
+     "chunk_id": "http://127.0.0.1:8765/site/products/au-digital-savings-account.html#s3",
+     "fact_ids": [
+      "http://127.0.0.1:8765/site/products/au-digital-savings-account.html#s3/f0",
+      "http://127.0.0.1:8765/site/products/au-digital-savings-account.html#s3/f1"
+     ],
+     "values": [
+      "Aadhaar Card",
+      "Pan Card"
+     ]
+    },
+    {
+     "url": "http://127.0.0.1:8765/site/blog/savings-account-guide.html",
+     "title": "How to open a savings account: a simple guide",
+     "rank": 4.5,
+     "rank_label": "Blog (supporting source)",
+     "effective_from": "2026-02-10",
+     "chunk_id": "http://127.0.0.1:8765/site/blog/savings-account-guide.html#s1",
+     "fact_ids": [
+      "http://127.0.0.1:8765/site/blog/savings-account-guide.html#s1/f0",
+      "http://127.0.0.1:8765/site/blog/savings-account-guide.html#s1/f1",
+      "http://127.0.0.1:8765/site/blog/savings-account-guide.html#s1/f2"
+     ],
+     "values": [
+      "Aadhaar Card",
+      "Pan Card",
+      "3-month bank statement"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-royale-savings-account:min_balance",
+   "product": "au-royale-savings-account",
+   "topic": "min_balance",
+   "type": "same_rank",
+   "status": "needs_review",
+   "winner_url": null,
+   "sources": [
+    {
+     "url": "http://127.0.0.1:8765/site/products/au-royale-savings-account-offer.html",
+     "title": "AU Royale Savings Account - Festive Offer",
+     "rank": 2,
+     "rank_label": "Official product page",
+     "effective_from": "2026-12-01",
+     "chunk_id": "http://127.0.0.1:8765/site/products/au-royale-savings-account-offer.html#s1",
+     "fact_ids": [
+      "http://127.0.0.1:8765/site/products/au-royale-savings-account-offer.html#s1/f0"
+     ],
+     "values": [
+      "Rs. 50,000 (quarterly average balance)"
+     ]
+    },
+    {
+     "url": "http://127.0.0.1:8765/site/products/au-royale-savings-account.html",
+     "title": "AU Royale Savings Account",
+     "rank": 2,
+     "rank_label": "Official product page",
+     "effective_from": "2026-06-01",
+     "chunk_id": "http://127.0.0.1:8765/site/products/au-royale-savings-account.html#s1",
+     "fact_ids": [
+      "http://127.0.0.1:8765/site/products/au-royale-savings-account.html#s1/f0"
+     ],
+     "values": [
+      "Rs. 1,00,000 (quarterly average balance)"
+     ]
+    }
+   ]
+  }
+ ],
+ "stale_pages": [
+  {
+   "url": "http://127.0.0.1:8765/site/archive/savings-rates-2023.html",
+   "title": "Savings Account Interest Rates (2023)",
+   "flags": [
+    "expired"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/site/blog/festive-offer.html",
+   "title": "Festive savings offer",
+   "flags": [
+    "stale_review"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/site/blog/savings-tips.html",
+   "title": "Five tips to grow your savings",
+   "flags": [
+    "injection_quarantined"
+   ]
+  }
+ ]
+}

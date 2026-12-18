@@ -1,0 +1,2 @@
+# How do I make a quick transfer without adding a payee?
+1. Login to the AU 0101 Business App 2. Go to Bank side 3. click Money Transfer, on the bottom navigation 4. For quick transfer, click Quick A/c transfer 5. Select the bank 6. Enter payee’s bank details or mobile number and click Verify & Pay 7. Enter amount, select mode, and click Proceed 8. Authenticate by entering OTP; transaction completes on OTP validation.

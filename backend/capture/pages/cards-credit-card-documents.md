@@ -1,0 +1,31 @@
+# Important Documents
+- Click here for MITC (with Schedule of Charges)
+- Click here for Credit Card Key Fact Statement
+- Click here for Credit Card Member Agreement
+- Click here for Credit Card Transaction Dispute Form
+- Click here for Insurance Terms and Conditions
+- Click here for Fair Practices Code
+- Click here for Instant EMI
+- Click here for Transaction conversion to EMI terms & conditions
+- Click here for Concierge Services
+- Click here for Priority Pass Lounges
+- Click here for Railway Lounges
+- Click here for List of Airport Lounges for LIT Card
+- Click here for MITC in Hindi language
+- Click here for MITC in Gujarati language
+- Click here for MITC in Marathi language
+- Click here for MITC in Punjabi language
+- Click here for MITC in Bengali language
+- Click here for MITC in Telgu language
+- Click here for MITC in Tamil language
+- Click here for MITC in Odia language
+- Click here for MITC in Kannada language
+- Click here for MITC in Malayalam language
+- Click here for Policy for Issuance & Conduct of Credit Card
+- Click here for Terms & Conditions on Recurring e-mandate for Merchant Platforms
+- Click here for Credit card Application Form
+- Click here Credit Card - Rent & Education transaction rule
+- Click here for Xpress Loan Terms and Conditions
+- Click here for Fuel/Utility/APR Terms & Conditions
+- Click here for SMARTLoan Terms and Conditions
+- Click here for Transportation / Fuel Transactions Terms & Conditions

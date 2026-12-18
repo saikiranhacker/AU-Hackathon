@@ -1,0 +1,2 @@
+# How can I transfer funds using Video Banking?
+Login to AU 0101 App and click on Video Banking. Select on Video Banking – Transactions. Click to make a Video Call Now or Schedule a Video Call for later date. Once your call is connected, you can make your request with our Video Banking Officer. You would need to share the beneficiary account details and give consent over the call for money transfer.

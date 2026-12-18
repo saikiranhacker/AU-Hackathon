@@ -1,0 +1,1234 @@
+{
+ "active": 10,
+ "previous": 9,
+ "registry": {
+  "http://127.0.0.1:8765/snapshot/personal-loan.html": {
+   "etag": "\"7cc0b1c516ca45f0f2c38429d8943008\"",
+   "last_modified": "Sun, 13 Dec 2026 06:14:14 GMT",
+   "hash": "d75d7f96756d56962ca0c734c109bd1756a54d54530fca88b1894b0035440bf3",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/personal-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/personal-loan",
+    "title": "AU Personal Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-personal-loan",
+    "chunks": 12,
+    "quarantined_chunks": 0,
+    "simhash": 4656438701832875704,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/home-loan.html": {
+   "etag": "\"5b6faae44b1af9fd47a068d47537ced5\"",
+   "last_modified": "Sun, 13 Dec 2026 06:14:42 GMT",
+   "hash": "24f290270cc4d1c52aab8d988dc26f8520981f9cb33fb7b1bcabb6737dcaa2f5",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/home-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/home-loan",
+    "title": "AU Home Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-home-loan",
+    "chunks": 10,
+    "quarantined_chunks": 0,
+    "simhash": 18062915142079007473,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/home-purchase-loan.html": {
+   "etag": "\"a8f1e21b7d0127a9535ef598dee8a37e\"",
+   "last_modified": "Sun, 13 Dec 2026 06:15:50 GMT",
+   "hash": "bc8e1fee3f61c31e88eb833e113585a031fce01af09d89f233314e5421826cb6",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/home-loan/home-purchase-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/home-loan/home-purchase-loan",
+    "title": "AU Home Purchase Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-home-loan",
+    "chunks": 17,
+    "quarantined_chunks": 0,
+    "simhash": 17490954955300576368,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/car-loan.html": {
+   "etag": "\"30f5d687540118647294f17869198f0a\"",
+   "last_modified": "Sun, 13 Dec 2026 06:16:00 GMT",
+   "hash": "834f527705a30526fa0a5c5f1a5082f401146b61c8fb6cc51a74a429f711bb3e",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/vehicle-loan/car-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/vehicle-loan/car-loan",
+    "title": "AU Car Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-car-loan",
+    "chunks": 3,
+    "quarantined_chunks": 0,
+    "simhash": 12796046007243534927,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-car-loan.html": {
+   "etag": "\"57f164cf7c50634996b1998a31051832\"",
+   "last_modified": "Sun, 13 Dec 2026 06:16:20 GMT",
+   "hash": "d5d80b4119fc609b3e41073e737df6ed61fc1bf6d4c6f67a9c414c9d33b12daa",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/vehicle-loan/car-loan/personal-car-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/vehicle-loan/car-loan/personal-car-loan",
+    "title": "AU Personal Car Loans",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-car-loan",
+    "chunks": 3,
+    "quarantined_chunks": 0,
+    "simhash": 10498070593445658181,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/savings-account.html": {
+   "etag": "\"8a75ad0a4598705658c5d1a9bd3f4c2a\"",
+   "last_modified": "Sun, 13 Dec 2026 06:16:54 GMT",
+   "hash": "9f706d81f64a84928b638749bd456ca4c86930703b09e9b78919e550c2f1b33f",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/savings-account",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/savings-account",
+    "title": "AU Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-savings-account",
+    "chunks": 17,
+    "quarantined_chunks": 0,
+    "simhash": 8680046072708451379,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/savings-interest-rates.html": {
+   "etag": "\"e265230179935a4a076e722b00dda40b\"",
+   "last_modified": "Sun, 13 Dec 2026 06:23:29 GMT",
+   "hash": "720a976818d1748393605d865272c59337d1286143ca4b7a1ce1a68154610095",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/interest-rates/savings-account-interest-rates",
+   "info": {
+    "url": "https://www.au.bank.in/interest-rates/savings-account-interest-rates",
+    "title": "Savings Account Interest Rates",
+    "page_type": "interest_rates",
+    "rank": 1,
+    "lang": "en",
+    "published": null,
+    "effective_from": "2026-10-01",
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-savings-account",
+    "chunks": 6,
+    "quarantined_chunks": 0,
+    "simhash": 7529349112059757217,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/fixed-deposits.html": {
+   "etag": "\"1e6a19a335ec21012754327c565a162c\"",
+   "last_modified": "Sun, 13 Dec 2026 06:17:43 GMT",
+   "hash": "50106c19748de116b3cca94b477799dc642aaeda83a02104c477f34d56c3be45",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/term-deposits/fixed-deposits",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/term-deposits/fixed-deposits",
+    "title": "AU Fixed Deposits",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-fixed-deposit",
+    "chunks": 3,
+    "quarantined_chunks": 0,
+    "simhash": 13104516347031782568,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/fd-interest-rates.html": {
+   "etag": "\"c01deb0552aa423fe8c29be05c88ba8d\"",
+   "last_modified": "Sun, 13 Dec 2026 06:23:29 GMT",
+   "hash": "77efa7d529f3eda5f0cdc1b9c0aeabec813f2136f171ff93a30047c0ab6010fa",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
+   "info": {
+    "url": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
+    "title": "Fixed Deposit Interest Rate for amounts lesser than Rs 3 Crores",
+    "page_type": "interest_rates",
+    "rank": 1,
+    "lang": "en",
+    "published": null,
+    "effective_from": "2026-09-01",
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-fixed-deposit",
+    "chunks": 6,
+    "quarantined_chunks": 0,
+    "simhash": 7983151435250037512,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/credit-cards.html": {
+   "etag": "\"51b9a788b69cdedbe4c4555b083e8d33\"",
+   "last_modified": "Sun, 13 Dec 2026 06:19:01 GMT",
+   "hash": "2a0e4bcfd7e9986d3cabd7c86e71389834a55e855f4032fc3a7057f7a80a1c7f",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/credit-cards",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/credit-cards",
+    "title": "AU Credit Cards",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": "au-credit-cards",
+    "chunks": 23,
+    "quarantined_chunks": 0,
+    "simhash": 17771071375583318796,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/service-fee.html": {
+   "etag": "\"2308ec0956e7fdfbd51820050bde6424\"",
+   "last_modified": "Sun, 13 Dec 2026 06:31:05 GMT",
+   "hash": "9c0d7d32aa88885897a625bad3fc7d5a98d81f883a741ed5df9f538a830677c5",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/service-fee",
+   "info": {
+    "url": "https://www.au.bank.in/service-fee",
+    "title": "Service Fees and Charges",
+    "page_type": "charges_schedule",
+    "rank": 1,
+    "lang": "en",
+    "published": null,
+    "effective_from": "2026-04-05",
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": null,
+    "chunks": 3,
+    "quarantined_chunks": 0,
+    "simhash": 1609648336522993859,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/contact-us.html": {
+   "etag": "\"502d96c62c43f9a8b60fd1e17198d86f\"",
+   "last_modified": "Sun, 13 Dec 2026 06:19:43 GMT",
+   "hash": "30fdc9112d2944edb9e771eb0a3478bbe3f06dd3e87a6ed91fd808f33abb089c",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/support/contact-us",
+   "info": {
+    "url": "https://www.au.bank.in/support/contact-us",
+    "title": "How can we help you?",
+    "page_type": "support",
+    "rank": 3,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": null,
+    "chunks": 2,
+    "quarantined_chunks": 0,
+    "simhash": 16274995911611416725,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/raise-complaint.html": {
+   "etag": "\"fe957d7f3f4043097cb1881f6603297c\"",
+   "last_modified": "Sun, 13 Dec 2026 06:20:06 GMT",
+   "hash": "a6fea9fdb58548ba03e1f3e8dec05764e9461647226ee8143d73350ef73da9e8",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/support/contact-us/raise-complaint",
+   "info": {
+    "url": "https://www.au.bank.in/support/contact-us/raise-complaint",
+    "title": "Raise a complaint",
+    "page_type": "support",
+    "rank": 3,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": null,
+    "chunks": 10,
+    "quarantined_chunks": 0,
+    "simhash": 17198140507069692235,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/safe-banking.html": {
+   "etag": "\"4a13c50317afa28991fa743ce5e06884\"",
+   "last_modified": "Sun, 13 Dec 2026 06:31:05 GMT",
+   "hash": "c395d43b15a0f4a844dc374c6c80549998ea0d5db517195f3500a541da7a7c55",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/safe-banking-page",
+   "info": {
+    "url": "https://www.au.bank.in/safe-banking-page",
+    "title": "Safe Banking",
+    "page_type": "faq",
+    "rank": 4,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-13",
+    "doc_version": null,
+    "product": null,
+    "chunks": 6,
+    "quarantined_chunks": 0,
+    "simhash": 13771735671437024782,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-savings-account-senior-citizen-savings-account.html": {
+   "etag": "\"a359086b12729729ac26d674bdbb3a80\"",
+   "last_modified": "Thu, 17 Dec 2026 05:04:53 GMT",
+   "hash": "ecacf562b239f88e9400d51f5e3bfd9a9966958520554e37d5412bb2fd498622",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/savings-account/senior-citizen-savings-account",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/savings-account/senior-citizen-savings-account",
+    "title": "AU Senior Citizen Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-senior-citizen-savings-account",
+    "chunks": 9,
+    "quarantined_chunks": 0,
+    "simhash": 7335704035765323482,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-savings-account-digital-savings-account.html": {
+   "etag": "\"58e980c705a599cadab9a432bbbd53fb\"",
+   "last_modified": "Thu, 17 Dec 2026 05:02:34 GMT",
+   "hash": "3b97538008822f7486e6d189114d12851332d9b01691c2e3619111f34a6d054f",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/savings-account/digital-savings-account",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/savings-account/digital-savings-account",
+    "title": "AU Digital Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-digital-savings-account",
+    "chunks": 9,
+    "quarantined_chunks": 0,
+    "simhash": 8831952718678718105,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-savings-account-salary-account.html": {
+   "etag": "\"2768a5a9a4ccb5972ac4ce8a38680cd1\"",
+   "last_modified": "Thu, 17 Dec 2026 05:04:53 GMT",
+   "hash": "7e130cba672e4e6ed8eb84b5b201570701b4000663b116d2da69463f58d1e9a0",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/savings-account/salary-account",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/savings-account/salary-account",
+    "title": "AU Salary Accounts",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-salary-account",
+    "chunks": 9,
+    "quarantined_chunks": 0,
+    "simhash": 6206311103547710173,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-vehicle-loan-two-wheeler-loan.html": {
+   "etag": "\"934f61415a220cb3e128c18a8470071b\"",
+   "last_modified": "Thu, 17 Dec 2026 05:00:18 GMT",
+   "hash": "19462b11d8bd75ca4406ea45e0b435ac83c4760c55559307ba7b6bde2611d7db",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/vehicle-loan/two-wheeler-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/vehicle-loan/two-wheeler-loan",
+    "title": "AU Two-Wheeler Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-two-wheeler-loan",
+    "chunks": 11,
+    "quarantined_chunks": 0,
+    "simhash": 5627199095149628426,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-gold-loan.html": {
+   "etag": "\"635b096d42a9a350eeb89124ac5dcd7c\"",
+   "last_modified": "Thu, 17 Dec 2026 05:00:19 GMT",
+   "hash": "af875dc310a291a7f0645b0fb123408aa0493df12ff6146f20b3a43e7ba08c66",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/gold-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/gold-loan",
+    "title": "AU Gold Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-gold-loan",
+    "chunks": 10,
+    "quarantined_chunks": 0,
+    "simhash": 7235951251630847156,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-savings-account-nri-savings-account.html": {
+   "etag": "\"57ec5086875da8fd68770c5714e6c6b6\"",
+   "last_modified": "Thu, 17 Dec 2026 05:12:38 GMT",
+   "hash": "3506bf2b0cf1ec910f582870ecd691fd51a84c27c496f65c07b3c28e1e0c02e7",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/savings-account/nri-savings-account",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/savings-account/nri-savings-account",
+    "title": "AU NRI Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-nri-savings-account",
+    "chunks": 10,
+    "quarantined_chunks": 0,
+    "simhash": 9174788678045893821,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-savings-account-kids-savings-account.html": {
+   "etag": "\"d0f188eecbdb5abd8b762e6fc01be7a3\"",
+   "last_modified": "Thu, 17 Dec 2026 05:12:39 GMT",
+   "hash": "a36b4dcf566dde60e41007347a98f3dd0f5e9bce5ef0aee2591be50e7df1363d",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/savings-account/kids-savings-account",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/savings-account/kids-savings-account",
+    "title": "AU Kids Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-kids-savings-account",
+    "chunks": 8,
+    "quarantined_chunks": 0,
+    "simhash": 6642860835725174192,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-savings-account-au-platinum.html": {
+   "etag": "\"0300e2863486003f65b8604fc9d87cea\"",
+   "last_modified": "Thu, 17 Dec 2026 05:12:39 GMT",
+   "hash": "1af524c0ffebe92e26872a59471424319f3bb9341de42c201031869a9d1685f9",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/savings-account/au-platinum",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/savings-account/au-platinum",
+    "title": "AU Platinum Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-platinum-savings-account",
+    "chunks": 10,
+    "quarantined_chunks": 0,
+    "simhash": 2818138139242646715,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-savings-account-women-savings-account.html": {
+   "etag": "\"eb67a6db647d0a4ffd414f868cdc9bee\"",
+   "last_modified": "Thu, 17 Dec 2026 05:12:39 GMT",
+   "hash": "7b5f4d34c1a0218e902920a01e4038b220d74515fc6ee739e596c79367a53802",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/savings-account/women-savings-account",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/savings-account/women-savings-account",
+    "title": "AU Women Savings Account",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-women-savings-account",
+    "chunks": 7,
+    "quarantined_chunks": 0,
+    "simhash": 7328862905802169243,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-home-loan-home-top-up-loan.html": {
+   "etag": "\"2542c41fab024c302a983ebcc9469b32\"",
+   "last_modified": "Thu, 17 Dec 2026 05:12:39 GMT",
+   "hash": "3691b542416f7d8c584624792fb9c8cf30fbc204b1b8160a260ba5cca0f1f967",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/home-loan/home-top-up-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/home-loan/home-top-up-loan",
+    "title": "AU Home Top Up Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-home-top-up-loan",
+    "chunks": 9,
+    "quarantined_chunks": 0,
+    "simhash": 11127493750929837166,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-home-loan-home-construction-loan.html": {
+   "etag": "\"ab3b79aa9237babae6400a2dbbc20ae1\"",
+   "last_modified": "Thu, 17 Dec 2026 05:12:39 GMT",
+   "hash": "1466acf4aebc079d215b95ddf5e6ad51ef4969e6b36f63da6fda7077d9cc3e82",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/home-loan/home-construction-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/home-loan/home-construction-loan",
+    "title": "AU Home Construction Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-home-construction-loan",
+    "chunks": 8,
+    "quarantined_chunks": 0,
+    "simhash": 11125382909814066286,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-home-loan-home-balance-transfer.html": {
+   "etag": "\"161e94c0578a2cdef992c28ba157cac8\"",
+   "last_modified": "Thu, 17 Dec 2026 05:12:39 GMT",
+   "hash": "6539d3ba582c362128fe98a1f7588255cbd1cad643589f3eb48c51d1fc8ee76b",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/home-loan/home-balance-transfer",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/home-loan/home-balance-transfer",
+    "title": "AU Home Loan Balance Transfer",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-home-balance-transfer",
+    "chunks": 8,
+    "quarantined_chunks": 0,
+    "simhash": 9835102780508427366,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-term-deposits-recurring-deposits.html": {
+   "etag": "\"b99a4d4e82426f80313118e6f97bdea9\"",
+   "last_modified": "Thu, 17 Dec 2026 05:26:59 GMT",
+   "hash": "d4b5cb9dd35fa2ac670fa2dea82217cd3513b4d6b596ad004565b30618c09bd0",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/term-deposits/recurring-deposits",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/term-deposits/recurring-deposits",
+    "title": "AU Recurring Deposits (RD)",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-recurring-deposit",
+    "chunks": 8,
+    "quarantined_chunks": 0,
+    "simhash": 17896279228700664247,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-current-account.html": {
+   "etag": "\"d824655ceafe6c45b10171371003d17b\"",
+   "last_modified": "Thu, 17 Dec 2026 05:25:05 GMT",
+   "hash": "b9b5ac31acf135d79c3406b33ffddf4010157feee5dfa6cd65583a3ec2c9968f",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/current-account",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/current-account",
+    "title": "AU Current Accounts",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-current-account",
+    "chunks": 9,
+    "quarantined_chunks": 0,
+    "simhash": 7523199741459840290,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-home-loan-home-improvement-loan.html": {
+   "etag": "\"ee156fcf542302e156a54165d6895531\"",
+   "last_modified": "Thu, 17 Dec 2026 05:25:54 GMT",
+   "hash": "95db11d2315c2afc4d99159139fa92a2941b7afc923ba4c968c208418a080167",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/home-loan/home-improvement-loan",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/home-loan/home-improvement-loan",
+    "title": "Home Improvement Loan",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-home-improvement-loan",
+    "chunks": 10,
+    "quarantined_chunks": 0,
+    "simhash": 10536273436945878264,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  },
+  "http://127.0.0.1:8765/snapshot/personal-banking-debit-cards.html": {
+   "etag": "\"1cab4b0167aaa16ec0e34867618677b0\"",
+   "last_modified": "Thu, 17 Dec 2026 05:25:55 GMT",
+   "hash": "e84566aba9304fda289a85a86169c1fc9c7ea35ec52f722db3a7c593cbd17307",
+   "status": 200,
+   "fail_count": 0,
+   "canonical": "https://www.au.bank.in/personal-banking/debit-cards",
+   "info": {
+    "url": "https://www.au.bank.in/personal-banking/debit-cards",
+    "title": "AU Debit Cards",
+    "page_type": "product",
+    "rank": 2,
+    "lang": "en",
+    "published": null,
+    "effective_from": null,
+    "expiry": null,
+    "reviewed": "2026-12-17",
+    "doc_version": null,
+    "product": "au-debit-card",
+    "chunks": 10,
+    "quarantined_chunks": 0,
+    "simhash": 14167875630886622516,
+    "flags": []
+   },
+   "last_crawled": "2026-12-17T10:59:31+05:30",
+   "last_checked": "2026-12-18T10:59:57+05:30",
+   "flags": []
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-13T12:11:09+05:30",
+   "event": "swap",
+   "version": 1,
+   "changed": 14,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-15T08:56:27+05:30",
+   "event": "conflict_review",
+   "detail": "au-savings-account:interest -> acknowledged"
+  },
+  {
+   "at": "2026-12-15T08:56:29+05:30",
+   "event": "conflict_review",
+   "detail": "au-savings-account:interest -> resolved (Verified with product team)"
+  },
+  {
+   "at": "2026-12-15T08:56:34+05:30",
+   "event": "swap",
+   "version": 2,
+   "changed": 14,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T10:31:36+05:30",
+   "event": "swap",
+   "version": 3,
+   "changed": 5,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T10:32:50+05:30",
+   "event": "swap",
+   "version": 4,
+   "changed": 19,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T10:33:41+05:30",
+   "event": "swap",
+   "version": 5,
+   "changed": 19,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T10:35:13+05:30",
+   "event": "swap",
+   "version": 6,
+   "changed": 19,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T10:42:59+05:30",
+   "event": "swap",
+   "version": 7,
+   "changed": 26,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T10:45:41+05:30",
+   "event": "swap",
+   "version": 8,
+   "changed": 26,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T10:48:02+05:30",
+   "event": "swap",
+   "version": 9,
+   "changed": 26,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T10:59:31+05:30",
+   "event": "swap",
+   "version": 10,
+   "changed": 30,
+   "failed": 0
+  },
+  {
+   "at": "2026-12-17T13:08:13+05:30",
+   "event": "conflict_review",
+   "detail": "au-savings-account:interest -> needs_review"
+  },
+  {
+   "at": "2026-12-17T13:35:51+05:30",
+   "event": "conflict_review",
+   "detail": "au-savings-account:interest -> resolved (done)"
+  }
+ ],
+ "versions": [
+  {
+   "version": 1,
+   "built_at": "2026-12-13T12:11:09+05:30",
+   "pages": 14,
+   "chunks": 121,
+   "facts": 432
+  },
+  {
+   "version": 2,
+   "built_at": "2026-12-15T08:56:33+05:30",
+   "pages": 14,
+   "chunks": 121,
+   "facts": 432
+  },
+  {
+   "version": 3,
+   "built_at": "2026-12-17T10:31:36+05:30",
+   "pages": 19,
+   "chunks": 167,
+   "facts": 573
+  },
+  {
+   "version": 4,
+   "built_at": "2026-12-17T10:32:50+05:30",
+   "pages": 19,
+   "chunks": 167,
+   "facts": 573
+  },
+  {
+   "version": 5,
+   "built_at": "2026-12-17T10:33:41+05:30",
+   "pages": 19,
+   "chunks": 167,
+   "facts": 573
+  },
+  {
+   "version": 6,
+   "built_at": "2026-12-17T10:35:13+05:30",
+   "pages": 19,
+   "chunks": 169,
+   "facts": 574
+  },
+  {
+   "version": 7,
+   "built_at": "2026-12-17T10:42:59+05:30",
+   "pages": 26,
+   "chunks": 229,
+   "facts": 783
+  },
+  {
+   "version": 8,
+   "built_at": "2026-12-17T10:45:41+05:30",
+   "pages": 26,
+   "chunks": 229,
+   "facts": 783
+  },
+  {
+   "version": 9,
+   "built_at": "2026-12-17T10:48:02+05:30",
+   "pages": 26,
+   "chunks": 229,
+   "facts": 783
+  },
+  {
+   "version": 10,
+   "built_at": "2026-12-17T10:59:31+05:30",
+   "pages": 30,
+   "chunks": 266,
+   "facts": 889
+  }
+ ],
+ "crawl": {
+  "state": "completed",
+  "trigger": "scheduled",
+  "started_at": "2026-12-18T10:59:57+05:30",
+  "finished_at": "2026-12-18T10:59:57+05:30",
+  "pages_total": 30,
+  "processed": 30,
+  "phase": "done",
+  "changed": 0,
+  "unchanged": 30,
+  "failed": 0,
+  "excluded": 0,
+  "aliases": 0,
+  "message": "no changes; index version kept",
+  "log": [
+   {
+    "at": "2026-12-18T10:59:57+05:30",
+    "level": "info",
+    "msg": "Crawl started (scheduled)"
+   },
+   {
+    "at": "2026-12-18T10:59:57+05:30",
+    "level": "info",
+    "msg": "Discovered 30 URLs from 1 sitemap seed(s)"
+   },
+   {
+    "at": "2026-12-18T10:59:57+05:30",
+    "level": "info",
+    "msg": "Fetched 30 URLs: 0 changed, 30 unchanged, 0 failed, 0 excluded"
+   },
+   {
+    "at": "2026-12-18T10:59:57+05:30",
+    "level": "info",
+    "msg": "Smoke tests passed. No changes; index version kept"
+   }
+  ],
+  "version": 10
+ },
+ "config": {
+  "max_in_flight": 40,
+  "rate_session_per_min": 30,
+  "rate_ip_per_min": 120,
+  "rate_new_sessions_per_min": 30,
+  "search_only": false
+ },
+ "failed_urls": [],
+ "excluded_urls": [],
+ "conflicts": [
+  {
+   "id": "au-savings-account:interest",
+   "product": "au-savings-account",
+   "topic": "interest",
+   "type": "outranked",
+   "status": "needs_review",
+   "winner_url": "https://www.au.bank.in/interest-rates/savings-account-interest-rates",
+   "sources": [
+    {
+     "url": "https://www.au.bank.in/interest-rates/savings-account-interest-rates",
+     "title": "Savings Account Interest Rates",
+     "rank": 1,
+     "rank_label": "Schedule of charges / interest-rate page",
+     "effective_from": "2026-10-01",
+     "chunk_id": "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2",
+     "fact_ids": [
+      "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2/f2",
+      "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2/f3",
+      "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2/f4",
+      "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2/f5",
+      "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2/f6",
+      "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2/f7",
+      "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2/f8",
+      "https://www.au.bank.in/interest-rates/savings-account-interest-rates#s2/f9"
+     ],
+     "values": [
+      "2.50% | Interest will be calculated on an incremental slab basis for balances of less than Rs 100 Crores. The applicable interest rate will be applied to the balance falling within each slab. For e.g.: A/c Balance of Rs 30 Crores: Less than Rs 3 Lakhs (2.50%), next Rs 2 Lakhs (2.75%), next Rs 5 Lakhs (3.50%), next Rs 24.90 Crores (6.50%), next Rs 5 Crores (6.75%)",
+      "2.50%",
+      "2.75%",
+      "3.50%",
+      "6.50%",
+      "6.75%",
+      "7.00%* | For balances below Rs 1 Lakh, an interest rate of 2.50% p.a. will be applicable. For balances of Rs 1 Lakh to less than Rs 750 Crores, flat rate of 7.00% will be applied to the entire balance. For e.g.: A/c Balance of Rs 200 Crores: Less than Rs 1 Lakh (2.50%), next Rs 199.99 Crores (7.00%)",
+      "4.00%^ | For balances below Rs 1 Lakh, an interest rate of 2.50% p.a. will be applicable. For balances from Rs 1 Lakh to less than Rs 750 Crores, flat rate of 7.00% will be applied to the entire balance. For balances from Rs 750 Crores and above, flat rate of 4.00% will be applied. For e.g.: A/c Balance of Rs 800 Crores: Less than Rs 1 Lakh (2.50%), next Rs 749.99 Crores (7.00%), next Rs 50 Crores (4.00%)"
+     ]
+    },
+    {
+     "url": "https://www.au.bank.in/personal-banking/savings-account",
+     "title": "AU Savings Account",
+     "rank": 2,
+     "rank_label": "Official product page",
+     "effective_from": null,
+     "chunk_id": "https://www.au.bank.in/personal-banking/savings-account#s5",
+     "fact_ids": [
+      "https://www.au.bank.in/personal-banking/savings-account#s5/f0",
+      "https://www.au.bank.in/personal-banking/savings-account#s5/f1",
+      "https://www.au.bank.in/personal-banking/savings-account#s5/f2"
+     ],
+     "values": [
+      "Earn interest rate on savings account of up to 7%*p.a. with monthly interest payouts.",
+      "*On account balances from Rs 100 Crores to less than Rs 750 Crores. Rates are subject to change at the sole discretion of AU Small Finance Bank. T&C Apply.",
+      "Know more about Savings Account Interest Rates (https://www.au.bank.in/interest-rates/savings-account-interest-rates). To learn more about the interest you can earn with AU Small Finance Bank, go to Savings Account Calculator."
+     ]
+    }
+   ]
+  }
+ ],
+ "stale_pages": [],
+ "conflict_reviews": {
+  "au-savings-account:interest": {
+   "status": "resolved",
+   "note": "done",
+   "at": "2026-12-17T13:35:51+05:30"
+  }
+ },
+ "last_run_at": "2026-12-18T10:59:57+05:30",
+ "last_success_at": "2026-12-18T10:59:57+05:30",
+ "last_eval": {
+  "total": 51,
+  "seconds": 36.96,
+  "scorecard": {
+   "metrics": {
+    "correctness": {
+     "label": "Answer correctness",
+     "value": "86.3%",
+     "target": ">= 90%",
+     "pass": false
+    },
+    "citation_accuracy": {
+     "label": "Citation accuracy",
+     "value": "100%",
+     "target": ">= 95%",
+     "pass": true
+    },
+    "recall_at_5": {
+     "label": "Retrieval recall@5",
+     "value": "100%",
+     "target": ">= 90%",
+     "pass": true
+    },
+    "unsupported_claim_rate": {
+     "label": "Unsupported-claim rate",
+     "value": "0%",
+     "target": "< 2%",
+     "pass": true
+    },
+    "language_gap": {
+     "label": "Max language gap",
+     "value": "17.6 pts",
+     "target": "<= 5 pts",
+     "pass": false
+    },
+    "p95_latency_ms": {
+     "label": "p95 latency",
+     "value": "1574 ms",
+     "target": "<= 6000 ms",
+     "pass": true
+    },
+    "p50_latency_ms": {
+     "label": "p50 latency",
+     "value": "1020 ms",
+     "target": "-",
+     "pass": true
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 17,
+     "correct_pct": 76.5
+    },
+    "hinglish": {
+     "n": 17,
+     "correct_pct": 94.1
+    },
+    "hi": {
+     "n": 17,
+     "correct_pct": 88.2
+    }
+   }
+  },
+  "failures": [
+   {
+    "id": "en-pl-fee",
+    "q": "What is the processing fee for a personal loan?",
+    "expected": "verified",
+    "got": "verified: missing 'Up to 4% of Approved Loan Amount'"
+   },
+   {
+    "id": "hi-pl-fee",
+    "q": "पर्सनल लोन की प्रोसेसिंग फीस कितनी है",
+    "expected": "verified",
+    "got": "verified: missing 'Up to 4% of Approved Loan Amount'"
+   },
+   {
+    "id": "en-fd-senior",
+    "q": "FD interest rate for senior citizens",
+    "expected": "verified",
+    "got": "verified: missing '12 Months 1 Day to 15 Months: 7.60%'"
+   },
+   {
+    "id": "en-cc-elig",
+    "q": "What is the credit card eligibility?",
+    "expected": "verified",
+    "got": "verified: missing '21 years to 60 years'"
+   },
+   {
+    "id": "en-complaint",
+    "q": "How do I raise a complaint?",
+    "expected": "verified",
+    "got": "verified: missing 'Email us'"
+   },
+   {
+    "id": "hinglish-complaint",
+    "q": "complaint kaise register karein",
+    "expected": "verified",
+    "got": "verified: missing 'Email us'"
+   },
+   {
+    "id": "hi-complaint",
+    "q": "शिकायत कैसे दर्ज करें",
+    "expected": "verified",
+    "got": "verified: missing 'Email us'"
+   }
+  ],
+  "at": "2026-12-17T11:02:08+05:30"
+ }
+}

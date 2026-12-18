@@ -1,0 +1,2 @@
+# How do I apply for a QR through My QR by creating a new VPA?
+1. Login to the AU 0101 Business App and go to the Business section 2. Click on My QR >> Apply for QR 3. Create a new VPA ID; select from suggested VPAs and click Confirm 4. Settlement account, cycle, and delivery address will be pre-selected; you can change by clicking Change 5. Click Proceed 6. Post MPIN authentication, QR will be created successfully and the QR kit will be delivered.

@@ -1,0 +1,2 @@
+# How do I add a payee for bank transfers?
+1. Login to the AU 0101 Business App 2. Go to Bank side 3. click Money Transfer, on the bottom navigation 4. Click Transfer to Payee 5. Click on Add new payee 6. Add payee details: Payee Name, optional Mobile Number, Payee’s bank account details 7. Optionally add UPI/VPA ID, Address Details, Tax Payments 8. Click Continue 9. Post MPIN authentication, the payee is created and you can transfer money to the payee.

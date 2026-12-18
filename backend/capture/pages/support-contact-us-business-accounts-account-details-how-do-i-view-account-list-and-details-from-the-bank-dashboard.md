@@ -1,0 +1,2 @@
+# How do I view account list and details from the Bank dashboard?
+1. Login to the AU 0101 Business App 2. Go to Bank side 3. In Accounts section, click View All to view accounts 4. All accounts with status will be visible; click an account to view details 5. View Account Details: Account Number, Account Name, Account Type, Account Balance, Account Services, Detailed Statement (view/download., Interest Certificate (view/download., and Recent Transactions.

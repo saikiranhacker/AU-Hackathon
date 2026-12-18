@@ -1,0 +1,2 @@
+# How do I redeem my Credit Card Reward Points through AU 0101 App?
+Login to AU 0101 App and click on Credit Card. Select on Reward Points and click on Redeem Now. You will be re-directed to AU Rewardz portal, click on Redeem points from Menu. Select E-Gift voucher or add to Cart the product of your choice to redeem. Proceed to Payment & complete OTP verification. That’s it! You have redeemed your reward points.

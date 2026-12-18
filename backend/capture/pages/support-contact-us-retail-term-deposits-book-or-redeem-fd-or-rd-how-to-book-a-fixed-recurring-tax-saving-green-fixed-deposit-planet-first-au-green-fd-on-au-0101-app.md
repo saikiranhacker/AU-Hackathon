@@ -1,0 +1,2 @@
+# How to book a Fixed / Recurring / Tax Saving / Green Fixed Deposit (Planet First – AU Green FD) on AU 0101 App?
+Login to AU 0101 App Tap on FD/RD, and Select Open FD/RD Select Product, Enter Deposit Amount, Select Interest Pay-Out Frequency, Deposit Period and Debit Account Click on Next Set Maturity Instructions and you may Choose to Select a Nominee Proceed to Book your FD/RD Click Here to Open FD/RD

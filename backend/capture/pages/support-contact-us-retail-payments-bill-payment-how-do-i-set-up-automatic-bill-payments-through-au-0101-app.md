@@ -1,0 +1,2 @@
+# How do I set up automatic bill payments through AU 0101 App?
+Automatic Bill Payments can be set by you if you are an existing customer with us holding a Current or Savings Account: - Login to AU 0101 App and click on Bill Pay. - Select Bill Category and choose from various billers to pay your bills. - Post bill payment, click on set up standing instructions. - Choose the max. amount to be paid every month, date range and click on submit. - Enter your mPIN to confirm and set up auto bill payment.

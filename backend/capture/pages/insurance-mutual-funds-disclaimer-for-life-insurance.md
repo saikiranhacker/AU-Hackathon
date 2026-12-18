@@ -1,0 +1,2 @@
+# Disclaimer- for Life Insurance
+- BEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS/FRAUDULENT OFFERS IRDAI clarifies to public that: IRDAI and/or its officials are neither involved in any fraudulent/fictitious activities such as selling any kind of insurance and/or financial products nor invests in premiums. IRDAI does not announce any bonus. Any person receiving any such phone calls are requested to file a police complaint along with all the relevant details including phone number. Commission Disclosure

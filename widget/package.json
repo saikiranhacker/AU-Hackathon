@@ -1,0 +1,10 @@
+{
+  "name": "@au-sahayak/widget",
+  "version": "0.1.0",
+  "description": "Embeddable AU Sahayak chat widget (Shadow DOM, no credentials in the browser)",
+  "main": "widget.js",
+  "files": ["widget.js", "chat.js"],
+  "license": "UNLICENSED",
+  "private": true,
+  "keywords": ["chat", "widget", "banking", "web-component"]
+}

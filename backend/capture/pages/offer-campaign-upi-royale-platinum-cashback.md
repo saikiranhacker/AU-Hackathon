@@ -1,0 +1,15 @@
+# OFFER DETAILS
+- ₹25 cashback on first UPI transaction of the user, from AU 0101.
+- Applicable for transaction done only in the offer period.
+- Minimum transaction value must be ₹100.
+- Offer applicable for QR Scan & QR Upload transactions only.
+- Offer applicable for Royale & Platinum Savings Account holders only.
+- Applicable for users with Average Monthly Balance greater than or equal to ₹5,000 for the month of May 2025.
+- Transaction must be done via AU Royale or AU Platinum Savings Account only.
+- Offer valid once per customer, on the first eligible UPI transaction only within the offer period
+- Limited to the first 5,000 eligible customers only.
+- Offer valid from 23rd June 2025 to 23rd July 2025 (both days inclusive).
+- Cashback will be credited to the respective AU Small Finance Bank Savings Account used for the transaction, within 60 days after the end of offer period.
+- ⁠Any dispute shall be subject to jurisdiction of the Hon’ble High Court of judicature for Jaipur and all subordinate courts thereto.
+- AU Small Finance Bank reserves the right to withdraw or alter any of the terms and conditions of the offer at any time without prior notice.
+- AU Small Finance Bank is neither responsible for nor guarantees the product/services of participating establishments.

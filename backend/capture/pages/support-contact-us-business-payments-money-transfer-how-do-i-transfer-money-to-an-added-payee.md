@@ -1,0 +1,2 @@
+# How do I transfer money to an added payee?
+1. Login to the AU 0101 Business App 2. Go to Bank side 3. click Money Transfer, on the bottom navigation 4. Select from recent/saved payees or Click Transfer to Payee 5. Select an already added payee or click Add Payee to add 6. Select the payee’s bank account to which you want to transfer money 7. Enter amount, select mode, and Make Payment 8. Authenticate by entering OTP. 9. On OTP validation, transaction is successful.

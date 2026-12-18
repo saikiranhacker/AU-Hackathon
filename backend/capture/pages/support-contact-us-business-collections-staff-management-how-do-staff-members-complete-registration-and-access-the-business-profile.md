@@ -1,0 +1,2 @@
+# How do staff members complete registration and access the business profile?
+1. Staff logs in to AU0101 Business App and completes registration journey; set MPIN 2. After setting MPIN, staff sees a notification that they are added in Business profile; click Access 3. Post login, staff can switch profile and select Business profile 4. Once switched, staff sees business VPA details; user can toggle between business and bank sides.

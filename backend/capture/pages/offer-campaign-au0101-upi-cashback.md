@@ -1,0 +1,14 @@
+# OFFER DETAILS
+- ₹20 cashback on first UPI transaction of the user, from AU 0101.
+- Offer is only applicable for users who create UPI ID on AU 0101 and do first UPI transaction within the offer period
+- Minimum transaction value must be ₹100.
+- Offer applicable for QR Scan & QR Upload transactions only.
+- Offer applicable for AU Savings Account customers only
+- Offer valid once per customer, on the first eligible UPI transaction only within the offer period
+- Limited to the first 5,000 eligible customers only.
+- Offer valid from 18th October 2025 – 30th November 2025 (both days inclusive).
+- Cashback will be credited to the respective AU Small Finance Bank Savings Account used for the transaction, within 60 days after the end of offer period.
+- In the event of any disputes, differences or claims arising between the Bank or User (“Parties”) in connection with this cashback program, the Parties shall first endeavour to amicably settle such disputes, failing which the same shall be referred to a sole arbitrator to be appointed by the Bank. The arbitration proceedings shall be held in Jaipur and conducted in English language.
+- Any dispute shall be subject to jurisdiction of the Hon’ble High Court of judicature for Jaipur and all subordinate courts thereto.
+- AU Small Finance Bank reserves the right to withdraw or alter any of the terms and conditions of the offer at any time without prior notice.
+- AU Small Finance Bank is neither responsible for nor guarantees the product/services of participating establishments.

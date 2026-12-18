@@ -1,0 +1,14 @@
+# BillPay – Yatra Voucher Offer | Terms & Conditions
+- Offer is applicable only on BillPay transactions completed through the AU 0101 Mobile Application using an AU CASA account or Credit Card as the payment mode.
+- Offer is valid for transactions completed during the applicable 1st Dec – 31st Dec offer period (both days inclusive).
+- Eligible customers will receive a Yatra Flight Booking Voucher offering: A) Domestic Flights: Flat ₹750 off B) International Flights: Flat ₹2,000 off
+- Offer is applicable across all BillPay categories.
+- There is no minimum BillPay transaction amount required to qualify for the offer.
+- Each customer will be eligible for only one Yatra Voucher during the entire offer period, irrespective of the number of eligible BillPay transactions completed. For example, if a customer completes three eligible bill payments, they will still be eligible for only one voucher.
+- The Yatra voucher will be shared with eligible customers via their registered mobile number and/or email ID.
+- The voucher can be redeemed on eligible Yatra flight bookings until 31 March 2027.
+- The voucher and its redemption will be subject to the applicable Yatra terms and conditions.
+- In the event of any disputes, differences or claims arising between the Bank or User (“Parties”) in connection with this Voucher offer program, the Parties shall first endeavour to amicably settle such disputes, failing which the same shall be referred to a sole arbitrator to be appointed by the Bank. The arbitration proceedings shall be held in Jaipur and conducted in English language.
+- Any dispute shall be subject to jurisdiction of the Hon’ble High Court of judicature for Jaipur and all subordinate courts thereto.
+- AU Small Finance Bank reserves the right to withdraw or alter any of the terms and conditions of the offer at any time without prior notice
+- AU Small Finance Bank is neither responsible for nor guarantees the product/services of participating establishments.

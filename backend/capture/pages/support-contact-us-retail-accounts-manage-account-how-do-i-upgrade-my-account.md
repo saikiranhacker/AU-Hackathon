@@ -1,0 +1,2 @@
+# How do I upgrade my account?
+The Digital Journey to Upgrade Accounts is Applicable only to Eligible Customers. For more details, Please Contact your Nearest Branch or Relationship Manager 1. Log in to AU 0101 App/Net Banking 2. Click on 'Accounts' on Home Page 3. Eligible Customers will be Able to see Account Upgrade option 4. Choose your Preferred Variant and Add money where required to meet the Minimum Variant threshold

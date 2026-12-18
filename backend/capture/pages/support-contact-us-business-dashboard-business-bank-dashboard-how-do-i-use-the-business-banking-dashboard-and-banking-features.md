@@ -1,0 +1,2 @@
+# How do I use the Business Banking dashboard and banking features?
+1. Login to the AU 0101 Business App 2. Toggle between Business and Bank sides 3. Use Dynamic QR 4. View QR Collections and Settlements, and download reports 5. Check recent transactions on AU QR; select VPA to check latest transactions 6. Select any existing CA/SA/OD/Deposit account 7. View/download account statements 8. Transfer money (Payee, Self, Multiple, Schedule. 9. Use Bill Pay, Tax Payments, Transaction Limit and Control 10. Manage staff 11. Create Dynamic QR and accept payments.

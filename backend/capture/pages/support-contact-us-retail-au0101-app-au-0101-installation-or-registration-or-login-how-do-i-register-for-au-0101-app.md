@@ -1,0 +1,2 @@
+# How do I register for AU 0101 App?
+Non-AU Small Finance Bank Customer: If you do not have an existing relationship with AU Small Finance Bank, you simply need to verify your mobile number, input your name, Email ID and submit to register. AU Small Finance Bank Customer: If you already have any of the accounts (Loans/ Deposits/ Overdraft/ Current/ Savings Accounts) or have taken a Credit Card from AU Small Finance Bank, you can register on the AU 0101 App by following the steps mentioned here.

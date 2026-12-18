@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /site/login.html
+Disallow: /site/calculators/
+Allow: /site/
+
+Sitemap: /site/sitemap.xml

@@ -1,0 +1,2 @@
+# How do I change settlement cycle and account for a VPA?
+1. Login to the AU 0101 Business App 2.Click on hamburger menu to land in the Account & Settings tab 3. Click on Business and Store Setting 4. Click on Settlement Settings 5. VPA-wise settlement account and cycle will be visible; click the arrow to make changes 6. Change the settlement account and cycle; click Change for the selected VPA 7. Select a preferred settlement cycle and click Confirm; the cycle will be changed.
