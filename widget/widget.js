@@ -46,7 +46,7 @@
     if (loading) return;
     loading = true;
     var tag = document.createElement('script');
-    tag.src = opts.base + 'chat.js?v=9';
+    tag.src = opts.base + 'chat.js?v=10';
     tag.onload = function () {
       chat = window.AUSahayakChat.mount(root, opts, { launcher: btn, onToggle: sync });
       chat.open();
